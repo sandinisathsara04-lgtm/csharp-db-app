@@ -53,7 +53,7 @@ namespace app10
                         Batch VARCHAR(50),
                         Address VARCHAR(100)
                     );
-                    INSERT IGNORE INTO student VALUES (1, 'Kasun', 'IT', 'Batch 1', 'Colombo');";
+                    INSERT IGNORE INTO student VALUES (1, 'Nethma', 'IT', 'Batch 1', 'Colombo');";
 
                 MySqlCommand setupCmd = new MySqlCommand(createSQL, setupConn);
                 setupCmd.ExecuteNonQuery();
